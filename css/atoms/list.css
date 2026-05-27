@@ -1,0 +1,16 @@
+/* Markered list */
+
+.list-marker {
+    position: relative;
+}
+
+.list-marker::before {
+    content: '';
+    position: absolute;
+    left: calc(var(--base-spacing) * -1);
+    top: var(--base-spacing-min);
+    width: var(--base-spacing-min);
+    height: var(--base-spacing-min);
+    background-color: var(--color-primary-accent);
+    border-radius: 50%;
+}

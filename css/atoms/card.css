@@ -1,0 +1,88 @@
+/* Card */
+
+.card {
+    border-radius: var(--base-spacing);
+    overflow: hidden;
+    position: relative;
+}
+
+.card--primary {
+    border: 1px solid var(--color-grey-border);
+    background: var(--color-white);
+}
+
+.card--secondary {
+    background: var(--color-blue-light);
+}
+
+.card__image {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+.card__avatar {
+    width: 55%;
+    margin: 0 auto var(--base-spacing);
+
+    border-radius: 50%;
+}
+
+.card__tags {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: var(--base-spacing-min);
+    left: var(--base-spacing-min);
+    gap: var(--base-spacing-min);
+}
+
+.card__content {
+    padding: var(--base-spacing);
+}
+
+.card__subheading {
+    margin-bottom: calc(var(--base-spacing-min) * 1.5);
+}
+
+.card__subtitle {
+    margin-bottom: calc(var(--base-spacing-min) * 0.5);
+}
+
+.card__author {
+    margin-bottom: var(--base-spacing-min);
+}
+
+.card__separator {
+    height: 1px;
+    margin: var(--base-spacing) 0;
+    background: var(--color-grey-border);
+}
+
+.card__text {
+    margin-bottom: var(--base-spacing);
+
+    font-size: 14px;
+    line-height: 20px;
+    color: var(--color-text);
+}
+
+.card__price {
+    margin-bottom: calc(var(--base-spacing) * 1.5);
+
+    font-size: 32px;
+    line-height: 40px;
+    font-weight: 700;
+}
+
+.card__list {
+    margin-bottom: calc(var(--base-spacing) * 1.5);
+    padding-left: calc(var(--base-spacing-min) * 2.5);
+}
+
+.card__list li {
+    margin-bottom: var(--base-spacing-min);
+
+    font-size: 14px;
+    line-height: 20px;
+}

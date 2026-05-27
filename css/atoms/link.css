@@ -1,0 +1,45 @@
+/* Link */
+
+.link {
+    transition: all 0.3s;
+}
+
+.link--primary {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--color-text);
+}
+
+.link--primary--large {
+    font-size: 16px;
+    color: var(--color-text);
+}
+
+.link--primary--large:hover,
+.link--primary:hover {
+    color: var(--color-primary-accent);
+}
+
+.link--secondary {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--color-white);
+}
+
+.link--secondary:hover {
+    opacity: 0.7;
+}
+
+.link--light {
+    font-size: 12px;
+    font-weight: 400;
+    color: var(--color-placeholder);
+}
+
+.link--light:hover {
+    color: var(--color-blue);
+}
+
+.link--underlined {
+    text-decoration: underline;
+}

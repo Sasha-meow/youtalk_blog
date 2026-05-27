@@ -1,0 +1,43 @@
+/* Button */
+
+.button {
+    border-radius: var(--base-spacing-min);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: calc(var(--base-spacing-min) * 1.5) var(--base-spacing);
+    gap: var(--base-spacing-min);
+    transition: all 0.2s ease;
+    font-weight: 700;
+}
+
+.button--primary {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+}
+
+.button--primary:hover {
+    background-color: var(--color-primary-hovered);
+}
+
+.button--primary:active {
+    background-color: var(--color-primary-dark);
+}
+
+.button--secondary {
+    background-color: var(--color-secondary);
+    color: var(--color-primary-accent);
+}
+
+.button--secondary:hover {
+    background-color: var(--color-secondary-hovered);
+    color: var(--color-blue);
+}
+
+.button--secondary:active {
+    background: var(--color-secondary-dark);
+}
+
+.button--full {
+    width: 100%;
+}
